@@ -1177,6 +1177,164 @@ usar? Guiame sin darme la solución directa.
 <!-- _header: 'Para ir cerrando' -->
 <!-- _footer: 'Consideraciones finales' -->
 
+---
+
+<!-- _class: inverse -->
+<!-- _header: '' -->
+<!-- _footer: '' -->
+
+# <!-- fit --> Privacidad de datos
+## en LLMs públicas
+
+---
+
+<!-- _header: 'Privacidad' -->
+<!-- _footer: 'Lo que debes saber' -->
+
+# ¿Qué pasa con lo que escribís?
+
+## En servicios públicos (ChatGPT, Claude, Gemini...):
+- Tus conversaciones **pueden usarse para entrenamiento**
+- Los datos se almacenan en servidores externos
+- Personal de la empresa puede revisar conversaciones
+- No hay garantía de confidencialidad
+
+<!--
+NOTAS DEL ORADOR:
+- Las versiones gratuitas generalmente usan tus datos para mejorar el modelo.
+- Incluso las versiones pagas pueden almacenar datos.
+- OpenAI, Anthropic, Google tienen acceso a lo que escribís.
+- Esto no es malo per se, pero hay que ser consciente.
+-->
+
+---
+
+<!-- _header: 'Privacidad' -->
+
+# <!-- fit --> 🚨 Nunca compartas:
+
+- **Contraseñas** o credenciales
+- **Datos personales** (DNI, dirección, teléfono)
+- **Código confidencial** de empresas
+- **Información de clientes**
+- **Secretos comerciales**
+- **Datos médicos o financieros** propios o ajenos
+
+<!--
+NOTAS DEL ORADOR:
+- Parece obvio pero pasa TODO el tiempo.
+- Gente que pega código con API keys incluidas.
+- Desarrolladores que suben código de producción con datos reales.
+- Una vez que lo mandás, perdés control sobre esos datos.
+-->
+
+---
+
+<!-- _header: 'Privacidad' -->
+
+# El problema del código empresarial
+
+> Samsung prohibió ChatGPT después de que empleados
+> filtraran código fuente confidencial
+
+---
+
+<!-- _header: 'Privacidad' -->
+
+# El problema del código empresarial
+
+# Lo que subís a la IA puede:
+- Terminar en el modelo entrenado
+- Ser visto por empleados de la empresa
+- Filtrarse en respuestas a otros usuarios
+
+<!--
+NOTAS DEL ORADOR:
+- Caso real de Samsung en 2023.
+- Ingenieros subieron código propietario para debugging.
+- Ahora muchas empresas prohíben o restringen uso de IA pública.
+- El código que subís puede aparecer en respuestas a otros.
+-->
+
+---
+
+<!-- _header: 'Privacidad' -->
+
+# <!-- fit --> Buenas prácticas
+
+1. **Anonimizá** datos antes de pegar código
+2. **Reemplazá** nombres reales por ficticios
+3. **Eliminá** credenciales y tokens
+4. **Usá ejemplos genéricos** cuando sea posible
+5. **Revisá** antes de enviar
+
+<!--
+NOTAS DEL ORADOR:
+- Siempre revisar lo que pegás antes de darle Enter.
+- Si el código tiene emails reales, cambialos por ejemplo@test.com.
+- Si tiene API keys, borralas antes de pegar.
+- Acostumbrarse ahora, antes de trabajar con datos sensibles de verdad.
+-->
+
+---
+
+<!-- _header: 'Privacidad' -->
+<!-- _class: code -->
+
+# Ejemplo: Antes y Después
+
+❌ **NO hacer:**
+```python
+api_key = "sk-abc123secretkey456"
+user_email = "juan.perez@empresa.com"
+```
+
+✅ **SÍ hacer:**
+```python
+api_key = "TU_API_KEY_AQUI"
+user_email = "ejemplo@dominio.com"
+```
+
+---
+
+<!-- _header: 'Privacidad' -->
+
+# En el ámbito académico
+
+## Cuidado con:
+- Datos de investigación no publicada
+- Información de encuestas/entrevistas
+- Trabajos de otros estudiantes
+- Material con derechos de autor
+
+## Tu universidad puede tener políticas específicas
+
+<!--
+NOTAS DEL ORADOR:
+- Si están haciendo investigación, los datos pueden ser confidenciales.
+- Datos de encuestas tienen protección de privacidad.
+- No subir trabajos de compañeros sin permiso.
+- Algunas universidades tienen acuerdos especiales con proveedores de IA.
+-->
+
+---
+
+<!-- _class: inverse -->
+
+# <!-- fit --> Lo que subís a la IA
+# <!-- fit --> _ya no es solo tuyo_
+
+---
+
+<!-- _header: '' -->
+<!-- _footer: '' -->
+<!-- _paginate: false -->
+<!-- _class: inverse -->
+
+# <!-- fit --> ¿Preguntas?
+## **sobre privacidad**
+
+---
 
 <!-- _header: 'Verificación' -->
 
