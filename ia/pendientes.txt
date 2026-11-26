@@ -10,3 +10,8 @@ Generación de cuestionarios
 
 Mejores practicas (de lo personalmente visto)
 
+
+# Uso 'docente'
+
+- Creación de cuestionarios (y variaciones)
+
