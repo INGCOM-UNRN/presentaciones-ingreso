@@ -10,6 +10,10 @@ Este es el índice de presentaciones utilizadas en el Curso de Ingreso para Inge
 ## Índice de Presentaciones
 
 
+### Raíz
+
+* [Manual del Tema UNRN para Marp](UNRN-manual.html)
+
 ### IA_tecnicas
 
 * [<!-- fit --> Comprensión de Conceptos](IA_tecnicas/05_comprension_conceptos.html)
@@ -72,6 +76,7 @@ Este es el índice de presentaciones utilizadas en el Curso de Ingreso para Inge
 * [<!-- fit --> Funciones Avanzadas](python/4.5_lambda_recursion.html)
 * [<!-- fit --> Funciones](python/4.1_intro_funciones.html)
 * [<!-- fit --> Fundamentos de Python](python/1.1_intro_python.html)
+* [<!-- fit --> Hola Python 🐍](python/0_bienvenida.html)
 * [<!-- fit --> Lazos: for](python/2.5_for.html)
 * [<!-- fit --> Lazos: while](python/2.4_while.html)
 * [<!-- fit --> Listas: Básico](python/3.2_listas_basico.html)
@@ -84,3 +89,7 @@ Este es el índice de presentaciones utilizadas en el Curso de Ingreso para Inge
 * [<!-- fit --> Scope: Alcance de Variables](python/4.4_scope_docstring.html)
 * [<!-- fit --> Variables y Tipos](python/1.2_variables_tipos.html)
 * [<!-- fit --> elif y Múltiples Condiciones](python/2.3_elif_ternario.html)
+
+### tools
+
+* [Guía de Estilo y Uso: Presentaciones UNRN (Marp)](tools/estilo_UNRN.html)

@@ -2,12 +2,44 @@
 /* Author: martinvilu https://github.com/martinvilu/ */
 /* UNRN_3: Fusión de estructura (UNRN_2) + apariencia (UNRN_1) */
 
-
 /*
- * lead para portada secciones
- * inverse que solo invierte colores
- * code para diapositivas de mucho código
- * compact
+ * CLASES DISPONIBLES:
+ * 
+ * BÁSICAS (fondo blanco por defecto):
+ *   lead           - Portada/secciones (títulos grandes, alineación izquierda)
+ *   lead-dark      - Lead con fondo oscuro (#1b2437)
+ *   lead-accent    - Lead con fondo rojo (#eb2141)
+ *   
+ *   inverse        - Fondo rojo (#eb2141), texto blanco
+ *   
+ *   code           - Fondo oscuro optimizado para código
+ *   code-accent    - Código con fondo rojo (#eb2141)
+ *   
+ *   compact        - Texto más pequeño, más contenido
+ *   compact-dark   - Compact con fondo oscuro (#1b2437)
+ *   compact-accent - Compact con fondo rojo (#eb2141)
+ *   
+ *   centered       - Contenido centrado
+ *   centered-dark  - Centered con fondo oscuro (#1b2437)
+ *   centered-accent- Centered con fondo rojo (#eb2141)
+ *
+ * DOS COLUMNAS:
+ *   cols           - Dos columnas, fondo blanco
+ *   cols-dark      - Dos columnas, fondo oscuro (#1b2437)
+ *   cols-accent    - Dos columnas, fondo rojo (#eb2141)
+ *
+ * CARACTER GRANDE (GLYPH):
+ *   glyph          - Símbolo gigante, fondo blanco
+ *   glyph-dark     - Símbolo gigante, fondo oscuro (#1b2437)
+ *   glyph-accent   - Símbolo gigante, fondo rojo (#eb2141)
+ *
+ * GLYPH CON TEXTO (símbolo + texto a la derecha):
+ *   glyph-text        - Glyph con texto, fondo blanco
+ *   glyph-text-dark   - Glyph con texto, fondo oscuro (#1b2437)
+ *   glyph-text-accent - Glyph con texto, fondo rojo (#eb2141)
+ *
+ * NOTA: Las variantes -dark y -accent tienen placeholder para fondos SVG
+ * Ver UNRN-manual.md para ejemplos de uso
  */
 
 
@@ -98,6 +130,44 @@ section.centered {
   text-align: center;
 }
 
+/* CLASE: Centered Dark */
+section.centered-dark {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  background-color: #1b2437;
+  /* background-image: url("data:image/svg+xml,..."); */
+  color: #fff;
+}
+
+section.centered-dark h1,
+section.centered-dark h2,
+section.centered-dark h3 {
+  color: #fff;
+}
+
+section.centered-dark h1 {
+  color: #eb2141;
+}
+
+/* CLASE: Centered Accent */
+section.centered-accent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  background-color: #eb2141;
+  /* background-image: url("data:image/svg+xml,..."); */
+  color: #fff;
+}
+
+section.centered-accent h1,
+section.centered-accent h2,
+section.centered-accent h3 {
+  color: #fff;
+}
+
 /* CLASE: Inverse - colores de UNRN_1 */
 section.inverse {
   background-color: #eb2141;
@@ -178,6 +248,68 @@ section.lead p {
   font-size: 0.8em;
 }
 
+/* CLASE: Lead Dark */
+section.lead-dark {
+  align-items: flex-start;
+  text-align: left;
+  background-color: #1b2437;
+  /* background-image: url("data:image/svg+xml,..."); */
+  color: #fff;
+}
+
+section.lead-dark h1 {
+  font-size: 3em;
+  color: #eb2141;
+  text-align: left;
+  transform: rotate(-2deg);
+  margin-bottom: 0.2em;
+}
+
+section.lead-dark h2,
+section.lead-dark h3,
+section.lead-dark h4,
+section.lead-dark h5 {
+  color: #fff;
+  text-align: left;
+}
+
+section.lead-dark p {
+  align-self: flex-end;
+  text-align: right;
+  font-size: 0.8em;
+}
+
+/* CLASE: Lead Accent */
+section.lead-accent {
+  align-items: flex-start;
+  text-align: left;
+  background-color: #eb2141;
+  /* background-image: url("data:image/svg+xml,..."); */
+  color: #fff;
+}
+
+section.lead-accent h1 {
+  font-size: 3em;
+  color: #fff;
+  text-align: left;
+  transform: rotate(-2deg);
+  margin-bottom: 0.2em;
+}
+
+section.lead-accent h2,
+section.lead-accent h3,
+section.lead-accent h4,
+section.lead-accent h5 {
+  color: #fff;
+  text-align: left;
+}
+
+section.lead-accent p {
+  align-self: flex-end;
+  text-align: right;
+  font-size: 0.8em;
+}
+
 /* CLASE: Code - colores de UNRN_1, estructura de UNRN_2 */
 section.code {
   background-color: #1b2437;
@@ -233,6 +365,101 @@ section.compact h1 {
   margin-bottom: 0.5em;
 }
 
+/* CLASE: Compact Dark */
+section.compact-dark {
+  font-size: 0.8em;
+  padding: 30px;
+  justify-content: flex-start;
+  background-color: #1b2437;
+  /* background-image: url("data:image/svg+xml,..."); */
+  color: #fff;
+}
+
+section.compact-dark h1 {
+  font-size: 1.5em;
+  margin-bottom: 0.5em;
+  color: #eb2141;
+}
+
+section.compact-dark h2,
+section.compact-dark h3 {
+  color: #fff;
+}
+
+section.compact-dark code {
+  background-color: #232a35;
+  color: #f8f8f2;
+}
+
+/* CLASE: Compact Accent */
+section.compact-accent {
+  font-size: 0.8em;
+  padding: 30px;
+  justify-content: flex-start;
+  background-color: #eb2141;
+  /* background-image: url("data:image/svg+xml,..."); */
+  color: #fff;
+}
+
+section.compact-accent h1,
+section.compact-accent h2,
+section.compact-accent h3 {
+  font-size: 1.5em;
+  margin-bottom: 0.5em;
+  color: #fff;
+}
+
+section.compact-accent code {
+  background-color: rgba(0,0,0,0.3);
+  color: #fff;
+}
+
+/* CLASE: Code Accent */
+section.code-accent {
+  background-color: #eb2141;
+  /* background-image: url("data:image/svg+xml,..."); */
+  color: #fff;
+  justify-content: flex-start;
+  padding-top: 60px;
+}
+
+section.code-accent header {
+  background-color: #fff;
+  color: #eb2141;
+}
+
+section.code-accent footer {
+  background-color: #fff;
+  color: #1b2437;
+}
+
+section.code-accent h1,
+section.code-accent h2,
+section.code-accent h3 {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.5em;
+}
+
+section.code-accent pre {
+  background-color: rgba(0,0,0,0.3);
+  border: 2px solid #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  width: 90%;
+  overflow: hidden;
+}
+
+section.code-accent code {
+  background-color: transparent;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 30px;
+  line-height: 1.4;
+  color: #fff;
+}
+
 /* Blockquotes - estilo de UNRN_1 con mejoras de UNRN_2 */
 blockquote {
   background: #f9f9f9;
@@ -262,4 +489,349 @@ img[alt~="center"] {
 code {
   font-family: "JetBrains Mono", monospace;
   background-color: #707070;
+}
+
+/* ============================================
+   LAYOUTS DE DOS COLUMNAS
+   Uso: <!-- _class: cols --> o cols-dark, cols-accent
+   ============================================ */
+
+/* Columnas base (fondo blanco) */
+section.cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto 1fr;
+  gap: 20px;
+  padding: 40px 30px 30px;
+  align-items: start;
+}
+
+section.cols h1,
+section.cols h2 {
+  grid-column: 1 / -1;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+section.cols .left,
+section.cols > *:nth-child(2) {
+  grid-column: 1;
+}
+
+section.cols .right,
+section.cols > *:nth-child(3) {
+  grid-column: 2;
+}
+
+section.cols img {
+  max-width: 100%;
+  height: auto;
+}
+
+section.cols pre {
+  width: 100%;
+  margin: 0;
+}
+
+/* Columnas fondo oscuro (#1b2437) */
+section.cols-dark {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto 1fr;
+  gap: 20px;
+  padding: 40px 30px 30px;
+  align-items: start;
+  background-color: #1b2437;
+  /* background-image: url("data:image/svg+xml,..."); */
+  color: #fff;
+}
+
+section.cols-dark h1,
+section.cols-dark h2 {
+  grid-column: 1 / -1;
+  text-align: center;
+  margin-bottom: 0;
+  color: #fff;
+}
+
+section.cols-dark .left,
+section.cols-dark > *:nth-child(2) {
+  grid-column: 1;
+}
+
+section.cols-dark .right,
+section.cols-dark > *:nth-child(3) {
+  grid-column: 2;
+}
+
+section.cols-dark img {
+  max-width: 100%;
+  height: auto;
+}
+
+section.cols-dark pre {
+  width: 100%;
+  margin: 0;
+  background-color: #232a35;
+  border: 1px solid #eb2141;
+}
+
+section.cols-dark code {
+  background-color: transparent;
+  color: #f8f8f2;
+}
+
+/* Columnas fondo accent (#eb2141) */
+section.cols-accent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto 1fr;
+  gap: 20px;
+  padding: 40px 30px 30px;
+  align-items: start;
+  background-color: #eb2141;
+  /* background-image: url("data:image/svg+xml,..."); */
+  color: #fff;
+}
+
+section.cols-accent h1,
+section.cols-accent h2 {
+  grid-column: 1 / -1;
+  text-align: center;
+  margin-bottom: 0;
+  color: #fff;
+}
+
+section.cols-accent .left,
+section.cols-accent > *:nth-child(2) {
+  grid-column: 1;
+}
+
+section.cols-accent .right,
+section.cols-accent > *:nth-child(3) {
+  grid-column: 2;
+}
+
+section.cols-accent img {
+  max-width: 100%;
+  height: auto;
+}
+
+section.cols-accent pre {
+  width: 100%;
+  margin: 0;
+  background-color: rgba(0,0,0,0.3);
+  border: 1px solid #fff;
+}
+
+section.cols-accent code {
+  background-color: transparent;
+  color: #fff;
+}
+
+/* ============================================
+   DIAPOSITIVAS DE CARACTER GRANDE (GLYPH)
+   Uso: <!-- _class: glyph --> o glyph-dark, glyph-accent
+   Para símbolos grandes: ¿?, ¡!, {}, etc.
+   ============================================ */
+
+/* Glyph base (fondo blanco) */
+section.glyph {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+section.glyph h1 {
+  font-size: 80vh;
+  line-height: 0.85;
+  margin: 0;
+  padding: 0;
+  transform: none;
+  color: #eb2141;
+}
+
+section.glyph h2 {
+  font-size: 10vh;
+  margin: 0;
+  color: #1b2437;
+}
+
+/* Glyph fondo oscuro (#1b2437) */
+section.glyph-dark {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #1b2437;
+  /* background-image: url("data:image/svg+xml,..."); */
+  color: #fff;
+}
+
+section.glyph-dark h1 {
+  font-size: 80vh;
+  line-height: 0.85;
+  margin: 0;
+  padding: 0;
+  transform: none;
+  color: #eb2141;
+}
+
+section.glyph-dark h2 {
+  font-size: 10vh;
+  margin: 0;
+  color: #fff;
+}
+
+/* Glyph fondo accent (#eb2141) */
+section.glyph-accent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #eb2141;
+  /* background-image: url("data:image/svg+xml,..."); */
+  color: #fff;
+}
+
+section.glyph-accent h1 {
+  font-size: 80vh;
+  line-height: 0.85;
+  margin: 0;
+  padding: 0;
+  transform: none;
+  color: #fff;
+}
+
+section.glyph-accent h2 {
+  font-size: 10vh;
+  margin: 0;
+  color: #fff;
+}
+
+/* ============================================
+   GLYPH CON TEXTO A LA DERECHA
+   Uso: <!-- _class: glyph-text --> o glyph-text-dark, glyph-text-accent
+   Caracter grande a la izquierda, texto a la derecha
+   ============================================ */
+
+/* Glyph-text base (fondo blanco) */
+section.glyph-text {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 30px;
+  align-items: center;
+}
+
+section.glyph-text h1 {
+  font-size: 50vh;
+  line-height: 0.85;
+  margin: 0;
+  padding: 0;
+  transform: none;
+  color: #eb2141;
+  text-align: center;
+  grid-column: 1;
+  grid-row: 1 / -1;
+}
+
+section.glyph-text h2 {
+  font-size: 2.5em;
+  margin: 0 0 0.5em 0;
+  color: #1b2437;
+  grid-column: 2;
+  text-align: left;
+}
+
+section.glyph-text p,
+section.glyph-text ul {
+  grid-column: 2;
+  text-align: left;
+  margin: 0;
+  font-size: 1.2em;
+}
+
+/* Glyph-text fondo oscuro (#1b2437) */
+section.glyph-text-dark {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 30px;
+  align-items: center;
+  background-color: #1b2437;
+  /* background-image: url("data:image/svg+xml,..."); */
+  color: #fff;
+}
+
+section.glyph-text-dark h1 {
+  font-size: 50vh;
+  line-height: 0.85;
+  margin: 0;
+  padding: 0;
+  transform: none;
+  color: #eb2141;
+  text-align: center;
+  grid-column: 1;
+  grid-row: 1 / -1;
+}
+
+section.glyph-text-dark h2 {
+  font-size: 2.5em;
+  margin: 0 0 0.5em 0;
+  color: #fff;
+  grid-column: 2;
+  text-align: left;
+}
+
+section.glyph-text-dark p,
+section.glyph-text-dark ul {
+  grid-column: 2;
+  text-align: left;
+  margin: 0;
+  font-size: 1.2em;
+}
+
+/* Glyph-text fondo accent (#eb2141) */
+section.glyph-text-accent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 30px;
+  align-items: center;
+  background-color: #eb2141;
+  /* background-image: url("data:image/svg+xml,..."); */
+  color: #fff;
+}
+
+section.glyph-text-accent h1 {
+  font-size: 50vh;
+  line-height: 0.85;
+  margin: 0;
+  padding: 0;
+  transform: none;
+  color: #fff;
+  text-align: center;
+  grid-column: 1;
+  grid-row: 1 / -1;
+}
+
+section.glyph-text-accent h2 {
+  font-size: 2.5em;
+  margin: 0 0 0.5em 0;
+  color: #fff;
+  grid-column: 2;
+  text-align: left;
+}
+
+section.glyph-text-accent p,
+section.glyph-text-accent ul {
+  grid-column: 2;
+  text-align: left;
+  margin: 0;
+  font-size: 1.2em;
 }
