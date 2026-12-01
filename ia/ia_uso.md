@@ -52,7 +52,7 @@ NOTAS DEL ORADOR:
 
 > Usar incorrectamente la IA en la universidad es como
 > pagar el gimnasio para que otro vaya a hacer ejercicio
-> [José Escamilla]([text](https://www.clarin.com/sociedad/jose-escamilla-usar-ia-tareas-escolares-pagar-suscripcion-gimnasio-pedirle-alguien-vaya-vos_0_9Hq0FuTGJu.html))
+> [José Escamilla](https://www.clarin.com/sociedad/jose-escamilla-usar-ia-tareas-escolares-pagar-suscripcion-gimnasio-pedirle-alguien-vaya-vos_0_9Hq0FuTGJu.html)
 
 
 <!--
